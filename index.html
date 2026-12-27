@@ -15,11 +15,11 @@ header{background:var(--o);color:#2a1208;padding:calc(16px + env(safe-area-inset
 .cab{display:flex;align-items:center;gap:10px;margin-bottom:12px}h1{font-size:26px;line-height:1.05;margin:0;flex:1;font-weight:700}
 #est{font-size:14px}#est:not(:empty){margin-top:8px}#cfg{background:none;padding:0 6px;text-decoration:underline}
 .ab{display:grid;grid-template-columns:1fr 1fr;background:#ffffff59;border-radius:14px;padding:4px}.ab button{background:none}.ab [aria-pressed=true]{background:#2a1208;color:#fff}
-#add{display:flex;gap:8px;margin-top:10px}#add input{background:#fff;color:#2a1208;border:0;font-size:18px;min-height:52px}#add input::placeholder{color:#7a5d50}#add button{background:#2a1208;color:#fff;min-height:52px;flex:none}
+#add{position:relative;display:flex;gap:8px;margin-top:10px}#add input{background:#fff;color:#2a1208;border:0;font-size:18px;min-height:52px}#add input::placeholder{color:#7a5d50}#add button{background:#2a1208;color:#fff;min-height:52px;flex:none}
 h2{font-size:15px;font-weight:600;color:var(--ot);margin:22px 0 2px}
 .it{display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--line);min-height:60px}
 .nm{flex:1;text-align:left;background:none;padding:8px 0;border-radius:4px;font-weight:500;font-size:17px;overflow-wrap:break-word}.nm small{display:block;color:var(--dim);font-weight:400;font-size:14px}
-.qt{display:flex;align-items:center;flex:none}.qt button{width:40px;padding:0;font-size:20px}.qt b{min-width:34px;text-align:center;font-weight:600}
+.qt{display:flex;align-items:center;flex:none}.qt button{width:40px;padding:0;font-size:20px}.qt b{min-width:34px;padding:0 5px;font-size:15px;white-space:nowrap;text-align:center;font-weight:600}
 .x{width:40px;padding:0;background:none;color:var(--dim);font-size:22px;flex:none}
 .bx{width:30px;height:30px;border:2px solid var(--dim);border-radius:9px;flex:none;display:grid;place-items:center}.ok .bx{background:var(--o);border-color:var(--o)}.ok .bx::after{content:"";width:8px;height:14px;border:solid #2a1208;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
 .mk{flex:1;display:flex;gap:12px;align-items:center;background:none;padding:10px 0;text-align:left;font-size:18px;min-height:60px;border-radius:4px}.mk small{display:block;color:var(--dim);font-weight:400;font-size:15px}.ok .mk span:last-child{text-decoration:line-through;color:var(--dim)}
@@ -27,6 +27,9 @@ h2{font-size:15px;font-weight:600;color:var(--ot);margin:22px 0 2px}
 .ed{background:var(--soft);border-radius:14px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 10px}.ed label{font-size:14px;color:var(--dim)}.ed label *{color:var(--ink)}.ed .in{grid-column:1/-1}.pri{background:#2a1208;color:#fff}.ed .pri{grid-column:1/-1}
 .ch{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.ch button{font-weight:400}
 .vz{padding:34px 0 10px;text-align:center}.vz strong{display:block;font-size:22px;margin-bottom:6px}.vz p{margin:0;color:var(--dim)}
+#ac{position:absolute;top:calc(100% + 6px);left:0;right:0;background:var(--bg);color:var(--ink);border-radius:14px;box-shadow:0 10px 30px #2a120859;overflow:hidden;z-index:8}#add #ac button{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:none;color:inherit;border-radius:0;border-bottom:1px solid var(--line);min-height:52px;font-size:17px}#add #ac button[aria-selected=true],#add #ac button:hover{background:var(--soft)}#ac small{display:block;color:var(--dim);font-weight:400;font-size:13px}#ac b{font-weight:500;font-size:15px;white-space:nowrap;flex:none}
+.so{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:16px}.so strong{font-size:20px}.so span{color:var(--dim);white-space:nowrap}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:26px}.sh h2{margin:0}.sh button{flex:none}.sa{display:flex;gap:8px;margin-top:10px}.sa button{flex:none}.di{margin:8px 0 0;color:var(--dim);font-size:15px}.ed2 button{border:1px dashed var(--ot);background:none}
 main{padding-bottom:150px}
 #pe{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom));z-index:4}#pe .w{display:flex;align-items:center;gap:12px}#pe div div{flex:1}#pe strong{display:block;font-size:20px}#pe small{color:var(--dim);font-size:14px}#fim{background:var(--o);color:#2a1208;flex:none}
 #to{position:fixed;left:50%;bottom:calc(112px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:14px;padding:4px 6px 4px 16px;display:flex;gap:8px;align-items:center;z-index:9;width:max-content;max-width:calc(100vw - 32px)}#to button{background:none;text-decoration:underline;color:inherit}
@@ -35,10 +38,10 @@ dialog{border:0;border-radius:20px;background:var(--bg);color:var(--ink);padding
 </style></head><body>
 <header><div class="w"><div class="cab"><h1>Lista de compras</h1><button id="cfg">Opções</button></div>
 <div class="ab" role="group" aria-label="Modo"><button id="m0" aria-pressed="true">Em casa</button><button id="m1" aria-pressed="false">No mercado</button></div>
-<form id="add"><input id="n" autocomplete="off" enterkeyhint="done" maxlength="300" placeholder="O que tá faltando?" aria-label="O que tá faltando?"><button>Anotar</button></form><div id="est" role="status"></div></div></header>
+<form id="add"><input id="n" autocomplete="off" enterkeyhint="done" maxlength="300" placeholder="O que tá faltando?" aria-label="O que tá faltando?" role="combobox" aria-autocomplete="list" aria-controls="ac" aria-expanded="false" autocorrect="off"><button>Anotar</button><div id="ac" role="listbox" aria-label="Itens encontrados" hidden></div></form><div id="est" role="status"></div></div></header>
 <main class="w" id="l"></main>
 <div id="pe" hidden><div class="w"><div><strong id="tot"></strong><small id="inf"></small></div><button id="fim">Terminei a compra</button></div></div>
 <div id="to" role="status" hidden><span></span><button id="un">Desfazer</button></div>
 <dialog id="dc"><form id="fc"><h2>Entrar na tua lista</h2><p id="pc">Cola aqui o link ou o código da tua lista.</p><label>Código<input id="k" required autocomplete="off" autocapitalize="none"></label><button class="pri">Abrir</button></form></dialog>
 <dialog id="dg"><div class="g"><h2>Opções</h2><button id="ins" class="pri" hidden>Instalar no celular</button><p id="como">Pra instalar: no Android, menu do Chrome e “Adicionar à tela inicial”. No iPhone, botão Compartilhar do Safari e “Adicionar à Tela de Início”.</p><button id="wpp">Copiar lista pro WhatsApp</button><button id="lk">Copiar link pra abrir em outro aparelho</button><p><small>Quem tiver esse link consegue ver e mudar a lista.</small></p><button id="fe">Fechar</button></div></dialog>
-<script src="app.js"></script></body></html>
+<script src="catalogo.js"></script><script src="app.js"></script></body></html>
